@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# SQLite database
+database/*.db
+
+# Environment variables and secrets
+.env
+
+# Operating system files
+.DS_Store
